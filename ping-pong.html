@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ping Pong Game</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/ping-pong.css" />
+  </head>
+  <body class="ping-pong-page">
+    <div class="ping-pong-container">
+      <header class="ping-pong-header">
+        <h1>Ping Pong Challenge</h1>
+        <p>Play solo against the computer or challenge a friend.</p>
+      </header>
+
+      <div class="ping-pong-controls" role="group" aria-label="Game controls">
+        <div class="ping-pong-scoreboard" aria-live="polite">
+          <span id="playerOneScore" aria-label="Player one score">0</span>
+          <span class="score-separator" aria-hidden="true">:</span>
+          <span id="playerTwoScore" aria-label="Player two score">0</span>
+        </div>
+
+        <div class="ping-pong-select">
+          <label for="modeSelect">Mode</label>
+          <select id="modeSelect" aria-label="Select game mode">
+            <option value="single">Single Player (vs AI)</option>
+            <option value="two">Two Players</option>
+          </select>
+        </div>
+
+        <div class="ping-pong-buttons">
+          <button type="button" class="ping-pong-button" id="startButton">
+            Start Game
+          </button>
+        </div>
+      </div>
+
+      <div class="status-message" id="statusMessage">Press Start to begin.</div>
+
+      <div class="ping-pong-canvas-wrapper">
+        <canvas
+          id="gameCanvas"
+          width="900"
+          height="500"
+          aria-label="Ping Pong game area"
+          role="img"
+        ></canvas>
+      </div>
+
+      <div class="ping-pong-instructions">
+        <p>
+          <strong>Player 1:</strong> Move the left paddle with W/S keys. In single-player mode you can also use the Arrow keys.<br />
+          <strong>Player 2:</strong> Move the right paddle with the Arrow keys (Two Player mode).
+        </p>
+      </div>
+    </div>
+
+    <script src="js/ping-pong.js"></script>
+  </body>
+</html>
